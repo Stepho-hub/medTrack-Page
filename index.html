@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MedTrack | Smarter Medication Tracking</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div id="medication">
+    <svg width="534" height="551" viewBox="0 0 534 551" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g filter="url(#filter0_f_815_1795)">
+            <path
+                d="M374 275.5C574.5 201.5 219.762 451 29.5 451C-160.762 451 -315 372.426 -315 275.5C-315 178.574 -160.762 100 29.5 100C219.762 100 -75.5 199 374 275.5Z"
+                fill="#0256F3" fill-opacity="0.2" />
+        </g>
+        <defs>
+            <filter id="filter0_f_815_1795" x="-415" y="0" width="948.524" height="551" filterUnits="userSpaceOnUse"
+                color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                <feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_815_1795" />
+            </filter>
+        </defs>
+    </svg>
+</div>
+
+
+    <!-- NAVBAR -->
+    <header class="navbar bordered-section">
+        <div class="logo" aria-label="MedTrack logo"><svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="50" height="50" rx="20" fill="#0256F3" />
+            <path
+                d="M26.3082 16.4913C27.263 15.5364 28.5581 15 29.9085 15C31.2588 15 32.5539 15.5364 33.5087 16.4913C34.4636 17.4461 35 18.7412 35 20.0915C35 21.4419 34.4636 22.737 33.5087 23.6918L23.6918 33.5087C22.737 34.4636 21.4419 35 20.0915 35C18.7412 35 17.4461 34.4636 16.4913 33.5087C15.5364 32.5539 15 31.2588 15 29.9085C15 28.5581 15.5364 27.263 16.4913 26.3082L26.3082 16.4913ZM32.4435 17.5565C32.1107 17.2235 31.7155 16.9593 31.2805 16.7791C30.8455 16.5988 30.3793 16.5061 29.9085 16.5061C29.4376 16.5061 28.9714 16.5988 28.5364 16.7791C28.1015 16.9593 27.7063 17.2235 27.3734 17.5565L22.9971 21.9328L28.0672 27.0029L32.4445 22.6266C32.7775 22.2937 33.0417 21.8985 33.2219 21.4636C33.4022 21.0286 33.4949 20.5624 33.4949 20.0915C33.4949 19.6207 33.4022 19.1545 33.2219 18.7195C33.0417 18.2845 32.7765 17.8893 32.4435 17.5565ZM23.8043 31.302C23.9373 31.1592 24.0097 30.9704 24.0062 30.7754C24.0028 30.5803 23.9238 30.3942 23.7858 30.2562C23.6478 30.1182 23.4617 30.0392 23.2667 30.0358C23.0716 30.0323 22.8828 30.1048 22.74 30.2378L21.2933 31.6835C21.0147 31.9624 20.6378 32.1209 20.2436 32.1251C19.8494 32.1292 19.4693 31.9786 19.185 31.7056L19.1679 31.6895C19.0966 31.621 19.0124 31.5672 18.9203 31.5313C18.8282 31.4953 18.7299 31.4778 18.6311 31.4798C18.5322 31.4818 18.4347 31.5033 18.3441 31.5429C18.2535 31.5826 18.1717 31.6398 18.1032 31.7111C18.0347 31.7824 17.9809 31.8665 17.9449 31.9587C17.9089 32.0508 17.8914 32.1491 17.8934 32.2479C17.8955 32.3468 17.9169 32.4443 17.9566 32.5349C17.9963 32.6255 18.0534 32.7073 18.1248 32.7758L18.1418 32.7919C18.7105 33.338 19.4706 33.6394 20.259 33.6313C21.0474 33.6233 21.8012 33.3064 22.3585 32.7487L23.8043 31.302Z"
+                fill="white" />
+        </svg>
+ MedTrack
+        </div>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#why" class="nav-link">Why</a>
+            <a href="#how" class="nav-link">How it works</a>
+            <a href="#cta" class="nav-link btn-nav-grey">Get the App</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Smarter medication tracking, made simple.</h1>
+            <p>MedTrack helps you stay consistent with your medications — smart reminders, progress tracking, and refill
+                alerts all in one place.</p>
+            <a href="#cta" class="btn btn-primary no-underline">Get the App</a>
+
+            <div class="features-inline centered-features" aria-hidden="false">
+                <div class="feature-pill"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M15.9998 2.66667C23.3638 2.66667 29.3332 8.63601 29.3332 16C29.3332 23.364 23.3638 29.3333 15.9998 29.3333C8.63584 29.3333 2.6665 23.364 2.6665 16C2.6665 8.63601 8.63584 2.66667 15.9998 2.66667ZM15.9998 8.00001C15.6462 8.00001 15.3071 8.14048 15.057 8.39053C14.807 8.64058 14.6665 8.97972 14.6665 9.33334V16C14.6666 16.3536 14.8071 16.6927 15.0572 16.9427L19.0572 20.9427C19.3086 21.1855 19.6454 21.3199 19.995 21.3169C20.3446 21.3139 20.6791 21.1736 20.9263 20.9264C21.1735 20.6792 21.3137 20.3448 21.3167 19.9952C21.3198 19.6456 21.1854 19.3088 20.9425 19.0573L17.3332 15.448V9.33334C17.3332 8.97972 17.1927 8.64058 16.9426 8.39053C16.6926 8.14048 16.3535 8.00001 15.9998 8.00001Z"
+                        fill="#0256F3" />
+                </svg> Simple SetUp</div>
+
+                <div class="feature-pill"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M15.9998 2.66667C23.3638 2.66667 29.3332 8.63601 29.3332 16C29.3332 23.364 23.3638 29.3333 15.9998 29.3333C8.63584 29.3333 2.6665 23.364 2.6665 16C2.6665 8.63601 8.63584 2.66667 15.9998 2.66667ZM15.9998 8.00001C15.6462 8.00001 15.3071 8.14048 15.057 8.39053C14.807 8.64058 14.6665 8.97972 14.6665 9.33334V16C14.6666 16.3536 14.8071 16.6927 15.0572 16.9427L19.0572 20.9427C19.3086 21.1855 19.6454 21.3199 19.995 21.3169C20.3446 21.3139 20.6791 21.1736 20.9263 20.9264C21.1735 20.6792 21.3137 20.3448 21.3167 19.9952C21.3198 19.6456 21.1854 19.3088 20.9425 19.0573L17.3332 15.448V9.33334C17.3332 8.97972 17.1927 8.64058 16.9426 8.39053C16.6926 8.14048 16.3535 8.00001 15.9998 8.00001Z"
+                        fill="#0256F3" />
+
+                </svg> Smart Reminder</div>
+                <div class="feature-pill"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M5.21867 0.000105482C3.4166 0.014918 1.66567 0.955105 0.702543 2.62323C-0.74352 5.12786 0.11298 8.36117 2.62692 9.79742L9.42842 13.7029C9.43154 13.7048 9.43442 13.7068 9.4376 13.7087C10.2931 14.2025 11.3392 13.9796 12.2619 13.4143C12.9187 13.0118 13.5525 12.4226 14.1104 11.6889C14.2116 11.9001 14.3222 12.1112 14.4435 12.321C15.1282 13.507 16.0057 14.439 16.9283 15.0041C17.6572 15.4508 18.4633 15.6834 18.8489 15.6395L19.7433 15.3035L19.7525 15.2984L19.7572 15.2954L26.5643 11.3865C29.0774 9.95004 29.9333 6.71736 28.4874 4.21311C27.5244 2.54498 25.7735 1.60479 23.9715 1.58998C23.9134 1.58956 23.8552 1.59008 23.7969 1.59154C22.924 1.61308 22.0705 1.85357 21.3147 2.29092C18.091 4.15217 16.686 4.97623 15.5462 5.63967C15.3589 5.22404 15.073 4.87623 14.671 4.64417C14.6189 4.61439 14.5655 4.58696 14.511 4.56198L14.5147 4.55536C13.1247 3.75286 11.9402 3.04786 7.87535 0.700981C7.11962 0.263642 6.26612 0.0231574 5.39323 0.00160549C5.33502 0.000188826 5.27683 -0.000290267 5.21867 0.000168067V0.000105482ZM5.16104 1.16373C5.88292 1.14811 6.61867 1.32411 7.29148 1.71248C9.93485 3.23873 11.3162 4.04498 12.3727 4.66123C12.1915 4.74195 12.0158 4.83457 11.8468 4.93848C10.9242 5.50379 10.0466 6.43573 9.36179 7.62186C8.67698 8.80798 8.30867 10.0339 8.28054 11.1155C8.27529 11.3167 8.28261 11.5159 8.30323 11.7097L3.20698 8.78336L3.20635 8.78298C1.24673 7.66348 0.584105 5.16448 1.71423 3.20717C2.45592 1.92267 3.78311 1.19373 5.16104 1.16373ZM13.58 5.53998C13.6517 5.53811 13.7197 5.54236 13.7837 5.55217C13.8975 5.56954 13.999 5.60467 14.087 5.65554C14.2708 5.76167 14.4244 5.95348 14.5266 6.23011C14.5241 6.23136 14.5216 6.23267 14.5192 6.23404C14.5032 6.24329 14.4877 6.25311 14.4721 6.26279L13.88 6.71967C13.5805 7.00761 13.3375 7.89342 13.3619 8.82717C13.3747 9.31498 13.4572 9.83217 13.6061 10.3619C13.0274 11.2947 12.312 12.0137 11.6517 12.4182C10.9417 12.8532 10.3742 12.9003 10.0219 12.697L10.022 12.6968L10.017 12.6939C9.66736 12.4886 9.42642 11.9747 9.44804 11.1459C9.46973 10.3134 9.77429 9.24342 10.3734 8.20592C10.9724 7.16817 11.7468 6.36967 12.457 5.93448C12.8897 5.66936 13.2696 5.54823 13.58 5.54011L13.58 5.53998ZM14.1388 14.4859L14.1389 14.4864V14.4859H14.1388ZM14.1389 14.4864C13.2549 21.8128 9.99267 20.8549 9.92723 25.471C9.89879 27.5633 11.8585 29.2912 14.2891 29.2912C16.7197 29.2912 18.7264 27.564 18.7264 25.471C18.7264 20.8316 15.1144 21.7847 14.1389 14.4864H14.1389ZM12.927 22.5012C12.6212 22.9627 12.4584 23.5043 12.4591 24.058C12.4591 25.6174 13.7227 26.8815 15.2816 26.8815C15.6201 26.8815 15.9446 26.8217 16.2454 26.7123C15.7412 27.393 14.9321 27.8322 14.0149 27.8322C13.6502 27.8333 13.2889 27.7622 12.9517 27.6231C12.6146 27.484 12.3083 27.2797 12.0505 27.0217C11.7927 26.7638 11.5884 26.4574 11.4495 26.1202C11.3105 25.7831 11.2397 25.4217 11.2409 25.057C11.2409 23.9043 11.9332 22.922 12.927 22.5012L12.927 22.5012Z"
+                        fill="#0256F3" />
+                </svg>Refill Alerts</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY (comes BEFORE how) -->
+    <section id="why" class="why-section bordered-section">
+        <div class="container">
+            <h2>Why MedTrack?</h2>
+            <div class="why-grid">
+                <div class="why-card"> <img src="images/bell.png" alt="" id="medication">
+                    <h3 class="why-title">Stay Consistent, Stay Healthy</h3>
+                    <p>MedTrack helps you build medication routines with smart daily reminders so you never miss a dose.
+                    </p>
+                </div>
+                <div class="why-card"><img src="images/bell.png" alt="" id="medication">
+                    <h3 class="why-title">Simple, Friendly, and Easy to Use</h3>
+                    <p>Designed for all ages — clean inputs and large touch targets make medication tracking
+                        stress-free.</p>
+                </div>
+                <div class="why-card"><img src="images/bell.png" alt="" id="medication">
+                    <h3 class="why-title">Smarter Reminders, Better Results</h3>
+                    <p>Refill alerts, progress streaks, and gentle notifications — everything to help you improve health
+                        outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WATCH VIDEO + HOW IT WORKS (Combined) -->
+    <section class="how-container bordered-section">
+        <div class="container">
+            <div class="watch-pill" role="button" tabindex="0" aria-label="Watch video">
+                <img src="images/tabler--video-filled.png" alt="" id="video">
+                <span>Watch Video</span>
+            </div>
+
+            <div id="how" class="how-section">
+                <div class="how-header">
+                    <h2 class="how-title">How MedTrack Works</h2>
+                    <p class="how-sub">We’ve made every step simple and delightful.</p>
+                </div>
+
+                <div class="steps-wrapper" aria-hidden="false">
+                    <div class="steps-top">
+                        <div class="step">
+                            <img src="images/iconamoon--profile-fill (1).png" alt="" id="medication">
+                            <h4>Register</h4>
+                            <p>Start your journey by creating an account or continue as a guest-no stress, no barriers. Your health tracking starts instantly.</p>
+                        </div>
+                        <div class="step">
+                            <img src="images/solar--pills-bold.png" alt="" id="medication">
+                            <h4>Set Up Your Medication</h4>
+                            <p>Add your medications, dosages and how often you take them. You can also input how many pills you currently have for refill tracking.</p>
+                        </div>
+                        <div class="step">
+                            <img src="images/solar--bell-linear.png" alt="" id="medication">
+                            <h4>Customize Your Reminder</h4>
+                            <p>Choose when you want to be notified — morning, afternoon, night, or custom times. The reminders are gentle and
+                            consistent.</p>
+                        </div>
+                    </div>
+
+                    <div class="steps-bottom">
+                        <div class="step">
+                           <img src="images/tabler--track.png" alt="" id="medication">
+                            <h4>Stay on Track with Smart Alerts</h4>
+                            <p>Receive timely reminders and log each dose as Taken, Remind Me Later, or Skip. Missed doses trigger smart alerts to keep
+                            you consistent.</p>
+                        </div>
+                        <div class="step">
+                            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                            <h4>Track Progress and Refill</h4>
+                            <p>View your medication history, streaks, and refill alerts when your stock runs low. MedTrack keeps you organized and in control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS (What Users Are Saying) -->
+    <section class="testimonials bordered-section">
+        <div class="container">
+            <h2>What Users Are Saying</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>The app is so easy to use. The buttons are big and clear. Even my mum uses it every day.</p>
+                        <span class="testimonial-name">Rita M., 38 – Caregiver</span>
+                    </div>
+                    <img src="image.jpg" alt="Rita M photo">
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>Sometimes I travel to rural areas with no internet. MedTrack still reminds me at the right time.
+                        </p>
+                        <span class="testimonial-name">Chinedu E., 41 – Field Worker</span>
+                    </div>
+                    <img src="image.jpg" alt="Chinedu E photo">
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>The 'Taken' and 'Remind Me Later' options are so helpful. It gives me control without stress.</p>
+                        <span class="testimonial-name">Tola K., 29 – Software Engineer</span>
+                    </div>
+                    <img src="image2.jpg" alt="Tola">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="cta bordered-section">
+        <div class="container">
+            <h2>Ready to take control of your medication?</h2>
+            <p>Join thousands staying consistent and healthy with MedTrack.</p>
+            <a href="#" class="btn btn-cta">Get the App</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bordered-section">
+        <div class="container footer-content">
+            <div class="footer-main">
+                <div class="logo"><svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="50" height="50" rx="20" fill="#0256F3" />
+                    <path
+                        d="M26.3082 16.4913C27.263 15.5364 28.5581 15 29.9085 15C31.2588 15 32.5539 15.5364 33.5087 16.4913C34.4636 17.4461 35 18.7412 35 20.0915C35 21.4419 34.4636 22.737 33.5087 23.6918L23.6918 33.5087C22.737 34.4636 21.4419 35 20.0915 35C18.7412 35 17.4461 34.4636 16.4913 33.5087C15.5364 32.5539 15 31.2588 15 29.9085C15 28.5581 15.5364 27.263 16.4913 26.3082L26.3082 16.4913ZM32.4435 17.5565C32.1107 17.2235 31.7155 16.9593 31.2805 16.7791C30.8455 16.5988 30.3793 16.5061 29.9085 16.5061C29.4376 16.5061 28.9714 16.5988 28.5364 16.7791C28.1015 16.9593 27.7063 17.2235 27.3734 17.5565L22.9971 21.9328L28.0672 27.0029L32.4445 22.6266C32.7775 22.2937 33.0417 21.8985 33.2219 21.4636C33.4022 21.0286 33.4949 20.5624 33.4949 20.0915C33.4949 19.6207 33.4022 19.1545 33.2219 18.7195C33.0417 18.2845 32.7765 17.8893 32.4435 17.5565ZM23.8043 31.302C23.9373 31.1592 24.0097 30.9704 24.0062 30.7754C24.0028 30.5803 23.9238 30.3942 23.7858 30.2562C23.6478 30.1182 23.4617 30.0392 23.2667 30.0358C23.0716 30.0323 22.8828 30.1048 22.74 30.2378L21.2933 31.6835C21.0147 31.9624 20.6378 32.1209 20.2436 32.1251C19.8494 32.1292 19.4693 31.9786 19.185 31.7056L19.1679 31.6895C19.0966 31.621 19.0124 31.5672 18.9203 31.5313C18.8282 31.4953 18.7299 31.4778 18.6311 31.4798C18.5322 31.4818 18.4347 31.5033 18.3441 31.5429C18.2535 31.5826 18.1717 31.6398 18.1032 31.7111C18.0347 31.7824 17.9809 31.8665 17.9449 31.9587C17.9089 32.0508 17.8914 32.1491 17.8934 32.2479C17.8955 32.3468 17.9169 32.4443 17.9566 32.5349C17.9963 32.6255 18.0534 32.7073 18.1248 32.7758L18.1418 32.7919C18.7105 33.338 19.4706 33.6394 20.259 33.6313C21.0474 33.6233 21.8012 33.3064 22.3585 32.7487L23.8043 31.302Z"
+                        fill="white" />
+                </svg>
+MedTrack</div>
+                <p>MedTrack helps you manage medication schedules, reduce missed doses, and get refill reminders —
+                    simply and securely.</p>
+                <div class="socials" aria-hidden="false">
+                    <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="X / Twitter" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="links-col">
+                    <h4 class="footer-heading">Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Download</a>
+                </div>
+                <div class="links-col">
+                    <h4 class="footer-heading">Support</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+<hr>
+        <div class="footer-bottom container">
+            <p>© 2025 MedTrack. All rights reserved</p>
+            <p>Made with ❤️ for healthier days</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
